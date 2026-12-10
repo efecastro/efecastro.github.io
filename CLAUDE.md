@@ -64,10 +64,16 @@ JS, un listener quita la clase `js` y todo se muestra. No quitar esto.
    pila apilada de Squid Games con las 5 que se despliega al tocar + GTA San Andreas; Federico va a mandar una 3ª).
 5. **Logos & branding** (`#branding`): tarjetas cuadradas por marca con variaciones al tocar (Adonay,
    Brasa Negra, MD Lash Studio, Mandipalmas) + caso de estudio "Los Perritos del Piti" (carrusel del manual).
-6. **Habilidades** (`#habilidades`): skills con estrellas (Premiere 5, AE 3, CapCut 5, Ps 4, Ai 3, Lr 5;
+6. **Apps y automatizaciones** (`#apps`, en el menú "Apps"): tarjetas COMPACTAS (celular con demo en loop
+   sin sonido + nombre + 1 frase + 4 funciones + tecnologías). Hoy: **Mis cuentas** (finanzas + cuentas de cobro
+   automáticas; PWA · Supabase · Cloudflare). Pendiente: **Ritmo** (rutina diaria + calorías).
+   Federico pidió que sea corta: "solo lo importante y lo llamativo". Solo datos de ejemplo, NUNCA reales
+   (el PDF de ejemplo de cuenta de cobro NO se publicó porque tenía C.C. y cuenta con pinta real).
+7. **Habilidades** (`#habilidades`): skills con estrellas (Premiere 5, AE 3, CapCut 5, Ps 4, Ai 3, Lr 5;
    Python 4, C# 5, Java 2, HTML/CSS 4, SQL/MySQL 4, Nube 3), educación, idiomas, "Además".
-7. **Servicios** (`#servicios`): 4 tarjetas con "Cotizar" → WhatsApp con mensaje prellenado.
-8. **Contacto:** correo, botón WhatsApp, iconos Instagram / TikTok / X. Botón flotante de WhatsApp
+8. **Servicios** (`#servicios`): 5 tarjetas (Reels, YouTube, Miniaturas, Flyers y logos, Apps web) con
+   "Cotizar" → WhatsApp con mensaje prellenado. La grilla es auto-fit (se acomoda sola si se agregan más).
+9. **Contacto:** correo, botón WhatsApp, iconos Instagram / TikTok / X. Botón flotante de WhatsApp
    (aparece tras la portada, se oculta en contacto).
 
 ## 5. Comportamientos importantes (y por qué)

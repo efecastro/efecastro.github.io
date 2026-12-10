@@ -33,7 +33,7 @@ La carpeta `sitio-web` es una copia vieja: se trabaja en la carpeta del reposito
 8. Contacto + botón flotante de WhatsApp
 
 **Al publicar cambios grandes:** en `index.html` sube el número `?v=...` de `styles.css`, `data.js` y `main.js`
-(ej. `?v=20261210b` → `?v=20261220`). Así los navegadores no mezclan archivos viejos con nuevos.
+(ej. `?v=20261210c` → `?v=20261220`). Así los navegadores no mezclan archivos viejos con nuevos.
 Si aun así ves algo raro, recarga con Cmd + Shift + R.
 
 ## Cómo agregar cosas (todo en `js/data.js`)
@@ -74,3 +74,9 @@ Varias imágenes = variaciones que cambian al tocar. Usa PNG/WebP con fondo tran
 - [ ] Vistas del video de fondo blanco.
 - [ ] Clips de vista previa para los videos de YouTube.
 - [ ] Showreel de 30–60 s, testimonios de clientes, TikTok ya está en Contacto (@efecastrooo).
+
+## Apps y automatizaciones (diciembre 2026)
+- Se editan en `js/data.js` → `apps`. Cada app: `name`, `tagline` (1 frase), `highlights` (máx. 4),
+  `tech`, `video` (demo vertical, sin audio, ~600 px de ancho), `poster` y `color` (acento).
+- Los archivos van en `assets/apps/`. Solo capturas con datos de ejemplo.
+

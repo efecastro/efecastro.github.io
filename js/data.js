@@ -199,6 +199,23 @@ window.PORTFOLIO = {
   },
 
   /* ------------------------------------------------------------------
+     6b. APPS Y AUTOMATIZACIONES (una tarjeta compacta por app)
+     video: demo vertical (celular) · highlights: 3–4 funciones cortas · color: acento de la app
+     IMPORTANTE: solo capturas con datos de ejemplo, nunca datos reales.
+     ------------------------------------------------------------------ */
+  apps: [
+    {
+      name: "Mis cuentas",
+      tagline: "Finanzas personales y cuentas de cobro automáticas.",
+      highlights: ["Cuentas de cobro en PDF y Word", "Lee las alertas del banco", "Gastos divididos entre amigos", "Notificaciones al celular"],
+      tech: "PWA · Supabase · Cloudflare",
+      video: "assets/apps/mis-cuentas-demo.mp4",
+      poster: "assets/apps/mis-cuentas-demo.jpg",
+      color: "#1f8a4c"
+    }
+  ],
+
+  /* ------------------------------------------------------------------
      7. SERVICIOS (cada uno con botón "Cotizar" por WhatsApp)
      msg: lo que aparece en el mensaje ("quiero cotizar ...")
      ------------------------------------------------------------------ */
@@ -211,6 +228,8 @@ window.PORTFOLIO = {
     { title: "Miniaturas",          msg: "miniaturas para YouTube",
       text: "Miniaturas llamativas y claras que invitan al clic." },
     { title: "Flyers y logos",      msg: "flyers o logos",
-      text: "Piezas para eventos y redes, e identidad de marca completa." }
+      text: "Piezas para eventos y redes, e identidad de marca completa." },
+    { title: "Apps web",            msg: "una app web o una automatización",
+      text: "Apps a la medida y automatizaciones: cobros, recordatorios, inventarios y pedidos." }
   ]
 };

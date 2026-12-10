@@ -9,7 +9,7 @@
      3. Videos: sonido/volumen, barra de tiempo, tarjetas, YouTube
      4. Trabajos: video destacado + clientes desplegables
      5. Diseño: carrusel de flyers (animado, antes/después) + miniaturas
-     6. Branding: logos con variaciones + caso de estudio
+     6. Branding: logos con variaciones + caso de estudio + apps
      7. Servicios + WhatsApp
      8. Lightbox, carruseles y animaciones al hacer scroll
    ===================================================================== */
@@ -571,6 +571,28 @@ addEventListener("error", () => document.documentElement.classList.remove("js"))
     bc.pages.forEach((src, i) =>
       $("#case-track").appendChild(html(`<img src="${src}" alt="${esc(bc.title)} · página ${i + 1}" loading="lazy" data-zoom="${src}" />`)));
   } else $("#brand-case").remove();
+
+  /* ---- 6.3 Apps y automatizaciones (tarjeta compacta: demo + lo esencial) ---- */
+  (DATA.apps || []).forEach((app) => {
+    const card = html(`
+      <article class="app reveal" style="--app:${app.color || "#b43cf0"}">
+        <div class="app__phone"><div class="app__screen">
+          <video src="${app.video}" poster="${app.poster}" muted loop playsinline preload="none"></video>
+        </div></div>
+        <div class="app__body">
+          <h3 class="app__name">${esc(app.name)}</h3>
+          <p class="app__tagline">${esc(app.tagline)}</p>
+          <ul class="app__features">${app.highlights.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+          <p class="app__tech">${esc(app.tech)}</p>
+        </div>
+      </article>`);
+    // la demo se reproduce sola (sin sonido) cuando está en pantalla
+    const v = $("video", card);
+    new IntersectionObserver(([en]) => {
+      if (en.isIntersecting) { v.preload = "auto"; v.play().catch(() => {}); } else v.pause();
+    }, { threshold: 0.3 }).observe(v);
+    $("#apps-list").appendChild(card);
+  });
 
   /* =================================================================
      7. SERVICIOS + WHATSAPP

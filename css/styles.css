@@ -549,7 +549,7 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 .reel-row .vcard__info { display: block; }
 
 /* ---------- servicios ---------- */
-.service-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
 .service {
   position: relative; display: flex; flex-direction: column;
   padding: 26px 22px 22px; border-radius: var(--radius);
@@ -693,6 +693,28 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 .skills--first { margin-top: 0; }
 
 /* =====================================================================
+   APPS Y AUTOMATIZACIONES (tarjetas compactas, caben 2 por fila)
+   ===================================================================== */
+.apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 18px; }
+.app {
+  display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 26px; align-items: center;
+  padding: 22px; border-radius: calc(var(--radius) + 6px); border: 1px solid var(--line);
+  background: radial-gradient(90% 120% at 0% 0%, color-mix(in srgb, var(--app) 22%, transparent), transparent 60%), var(--surface);
+  transition: border-color .4s, transform .5s var(--ease);
+}
+@media (hover: hover) { .app:hover { border-color: color-mix(in srgb, var(--app) 60%, transparent); transform: translateY(-3px); } }
+.app__phone { width: 100%; aspect-ratio: 780 / 1688; padding: 6px; border-radius: 30px; background: #0b0b0e;
+  border: 1px solid var(--line-2); box-shadow: 0 30px 60px -30px rgba(0,0,0,.9); }
+.app__screen { position: relative; width: 100%; height: 100%; border-radius: 24px; overflow: hidden; background: var(--app); }
+.app__screen video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.app__name { font-family: var(--f-display); font-weight: 400; font-size: clamp(34px, 3.6vw, 46px); line-height: 1.05; text-transform: uppercase; margin: 0 0 6px; }
+.app__tagline { margin: 0 0 16px; color: #efeaf5; font-weight: 600; }
+.app__features { list-style: none; margin: 0 0 16px; padding: 0; display: grid; gap: 8px; }
+.app__features li { position: relative; padding-left: 20px; font-size: 14.5px; color: #ddd6e6; }
+.app__features li::before { content: ""; position: absolute; left: 0; top: .5em; width: 9px; height: 9px; border-radius: 3px; background: var(--app); box-shadow: 0 0 10px var(--app); }
+.app__tech { margin: 0; font-family: var(--f-mono); font-size: 12px; color: var(--muted); letter-spacing: .04em; }
+
+/* =====================================================================
    DISEÑO: carrusel de flyers
    ===================================================================== */
 .carousel {
@@ -818,6 +840,8 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
     .edu-list li { grid-template-columns: 1fr; gap: 2px; }
   .compare__frame { cursor: pointer; }
   .brand figcaption { flex-direction: column; gap: 0; }
+  .app { grid-template-columns: 120px minmax(0, 1fr); gap: 16px; padding: 16px; }
+  .app__tagline { font-size: 15px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
