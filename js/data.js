@@ -49,11 +49,17 @@ window.PORTFOLIO = {
   /* ------------------------------------------------------------------
      2.1 DESTACADOS (lado a lado, debajo del video destacado)
      ------------------------------------------------------------------ */
+  // Pueden ser videos propios (src) o de YouTube (yt). Los de YouTube abren desde el inicio,
+  // donde está la intro.
   highlights: [
     { src: "assets/video/color-grading.mp4", poster: "assets/video/color-grading.jpg",
-      title: "Color grading", text: "Corrección de color LOG → REC, comparativa OFF / ON" },
+      title: "Color grading", text: "Andresitow · antes y después, LOG → REC" },
     { src: "assets/video/intro-vlog.mp4", poster: "assets/video/intro-vlog.jpg",
-      title: "Motion design", text: "Intro animada para vlog: títulos, ritmo y transiciones" }
+      title: "Motion design", text: "c.kickssVlog · intro animada con la máscara del arcángel" },
+    { yt: "POovGP_MjFo", start: 0,
+      title: "Intro · Copa Potrero", text: "LaJotadera · intro del vlog en Argentina" },
+    { yt: "bNJTCDDVqEc", start: 0,
+      title: "Intro · La Boca", text: "LaJotadera · intro del vlog en La Boca" }
   ],
 
   /* ------------------------------------------------------------------
@@ -63,7 +69,9 @@ window.PORTFOLIO = {
     { src: "assets/video/reel-amor.mp4", poster: "assets/video/reel-amor.jpg",
       title: "Make up 21 años", text: "Karen Giraldo · TikTok", vertical: true },
     { src: "assets/video/reel-karen-giraldo.mp4", poster: "assets/video/reel-karen-giraldo.jpg",
-      title: "FEM · Reel publicitario", text: "Karen Giraldo · TikTok", vertical: true }
+      title: "FEM · Reel publicitario", text: "Karen Giraldo · TikTok", vertical: true },
+    { src: "assets/video/reel-buen-punto.mp4", poster: "assets/video/reel-buen-punto.jpg",
+      title: "Buen Punto · ¿Qué no vendemos?", text: "Producción, grabación y edición · TikTok", vertical: true }
   ],
 
   /* ------------------------------------------------------------------
@@ -118,7 +126,9 @@ window.PORTFOLIO = {
       { yt: "UUT25jMaNpk", title: "Reaccionando a las mascotas de seguidores" },
       { yt: "rc9357pQH50", title: "Reaccionando a sus glow ups" }
     ]},
-    { name: "LaJotadera", about: "Podcast de fútbol", avatar: "assets/avatars/lajotadera.webp", videos: [
+    { name: "LaJotadera", about: "Podcast y vlogs de fútbol", avatar: "assets/avatars/lajotadera.webp", videos: [
+      { yt: "POovGP_MjFo", title: "Así vivía el kiosco de Blessd en Argentina · Vlog Copa Potrero" },
+      { yt: "bNJTCDDVqEc", title: "Camisetas a mitad de precio que en Colombia: así es La Boca" },
       { yt: "fp6rIgDhjpE", title: "¡Campeones! Medellín FC destruyó La Copa Creadores" }
     ]},
     { name: "Karen Giraldo", about: "@karen_333 · Reels para TikTok e Instagram", videos: [

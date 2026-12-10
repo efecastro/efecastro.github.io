@@ -801,7 +801,7 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
   .thumb--stack { order: -2; }
   .thumb-grid > .stack-panel { order: -1; }
   .thumb-grid { row-gap: 22px; }
-  .reel-row .vcard { flex: 1 1 calc(50% - 9px); }
+  .reel-row .vcard { flex: 0 0 calc(50% - 9px); }
   .hero__title-outline { -webkit-text-stroke-width: 1.5px; }
   .wa-float { right: 16px; bottom: 16px; width: 50px; height: 50px; }
   .sound-ctl { opacity: 1; transform: none; }
