@@ -22,7 +22,7 @@ La carpeta `sitio-web` es una copia vieja: se trabaja en la carpeta del reposito
 
 1. Portada (nombre grande, timecode)
 2. Sobre mí: bio y foto
-3. Trabajos: video destacado (fondo blanco) → destacados 2×2 (`highlights`: color grading, motion design e intros de LaJotadera;
+3. Trabajos: video destacado (fondo blanco) → destacados en fila de 3 (`highlights`: color grading, motion design e intro de LaJotadera;
    pueden ser mp4 propios `src` o YouTube `yt`) → Reels y TikToks (`reels`, incluye Buen Punto)
    → clientes desplegables (todos cerrados hasta tocarlos: Andresitow, El Muñetones, Ñero Entertainment, c.kickssVlog, Pelicanger, say_guz,
    LaJotadera, Karen Giraldo). Foto de perfil con `avatar` (imágenes en `assets/avatars/`, 200×200).
@@ -33,7 +33,7 @@ La carpeta `sitio-web` es una copia vieja: se trabaja en la carpeta del reposito
 8. Contacto + botón flotante de WhatsApp
 
 **Al publicar cambios grandes:** en `index.html` sube el número `?v=...` de `styles.css`, `data.js` y `main.js`
-(ej. `?v=20261210a` → `?v=20261220`). Así los navegadores no mezclan archivos viejos con nuevos.
+(ej. `?v=20261210b` → `?v=20261220`). Así los navegadores no mezclan archivos viejos con nuevos.
 Si aun así ves algo raro, recarga con Cmd + Shift + R.
 
 ## Cómo agregar cosas (todo en `js/data.js`)

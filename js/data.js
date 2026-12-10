@@ -56,10 +56,8 @@ window.PORTFOLIO = {
       title: "Color grading", text: "Andresitow · antes y después, LOG → REC" },
     { src: "assets/video/intro-vlog.mp4", poster: "assets/video/intro-vlog.jpg",
       title: "Motion design", text: "c.kickssVlog · intro animada con la máscara del arcángel" },
-    { yt: "POovGP_MjFo", start: 0,
-      title: "Intro · Copa Potrero", text: "LaJotadera · intro del vlog en Argentina" },
-    { yt: "bNJTCDDVqEc", start: 0,
-      title: "Intro · La Boca", text: "LaJotadera · intro del vlog en La Boca" }
+    { src: "assets/video/intro-lajotadera.mp4", poster: "assets/video/intro-lajotadera.jpg",
+      title: "Intro de vlog", text: "LaJotadera · intro del vlog en La Boca, Argentina" }
   ],
 
   /* ------------------------------------------------------------------

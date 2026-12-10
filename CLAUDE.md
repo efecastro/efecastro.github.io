@@ -51,9 +51,9 @@ JS, un listener quita la clase `js` y todo se muestra. No quitar esto.
 2. **Sobre mí** (`#sobre-mi`): bio + foto en Vespa (`about.webp`). Sin cifras.
 3. **Trabajos** (`#trabajos`):
    - **Video destacado:** "Adivina la streamer 2" (fondo blanco, Andresitow/Andresosky, yt `fNx1N6XFDZk`). `views` vacío.
-   - **Destacados** (`highlights`, cuadrícula 2×2): Color grading (Andresitow, antes/después, mp4 propio),
-     Motion design (intro c.kickssVlog con máscara del arcángel, mp4 propio), Intro Copa Potrero y Intro
-     La Boca (LaJotadera, YouTube).
+   - **Destacados** (`highlights`, fila de 3, todos mp4 propios): Color grading (Andresitow, antes/después),
+     Motion design (intro c.kickssVlog con máscara del arcángel), Intro de vlog (LaJotadera, La Boca).
+     Los videos completos de LaJotadera van SOLO en su fila de cliente.
    - **Reels y TikToks** (`reels`): Make up 21 años y FEM (Karen Giraldo), Buen Punto (producción + grabación + edición).
    - **Clientes** (`clients`, filas desplegables, **todas cerradas al cargar**), en este orden:
      Andresitow (6) · El Muñetones (7, incluye serie completa Squid Games Colombia con patrocinio Honda Motos)
@@ -101,7 +101,7 @@ JS, un listener quita la clase `js` y todo se muestra. No quitar esto.
 3. **Pruebas sociales:** vistas (featured `views`), testimonios cortos de El Muñe / Andresitow, "Han confiado en mí".
 4. **Tercera miniatura** para completar el trío (Federico la enviará).
 5. **Clips `preview`** sin anuncios para los mejores videos de YouTube (sacados de sus archivos originales).
-6. Mejor intro de LaJotadera (él dijo que hará una mejor) → cambiar en `highlights`.
+6. Si hace una intro mejor, reemplazar `assets/video/intro-lajotadera.mp4` en `highlights`.
 7. Correo profesional (ej. Gmail con la marca) en vez de hotmail; dominio propio (`efecastro.com`).
 8. Analítica simple (GoatCounter/Plausible) para saber visitas.
 9. Pelicanger tiene 1 solo video → agregar 2–3 o bajarlo de orden.

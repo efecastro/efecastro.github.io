@@ -686,7 +686,7 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 }
 
 /* Destacados lado a lado */
-.highlights { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.highlights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .highlight .vcard__info { display: block; padding-top: 12px; }
 .highlight .vcard__info h4 { font-family: var(--f-display); font-weight: 400; font-size: 26px; text-transform: uppercase; letter-spacing: 0.01em; }
 .highlight .vcard__info p { margin: 2px 0 0; color: var(--muted); font-size: 14px; }
